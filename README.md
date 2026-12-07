@@ -37,9 +37,8 @@ dependencies: [
 ]
 ```
 
-> Replace `<version>` with a tag from this repository (listed under **Tags**
-> or **Releases**). Prerelease tags carry a `-beta.N` suffix, where `N` is
-> the prerelease number.
+> Replace `<version>` with a tag from this repository (listed under **Tags**).
+> Prerelease tags carry a `-beta.N` suffix, where `N` is the prerelease number.
 
 Then add `Yodo1MasMediationApplovin` to your target:
 
@@ -75,7 +74,6 @@ Individual adapters are available as separate products. Copy the lines you need 
 // AppLovin
 .product(name: "Yodo1MasMediationApplovin", package: "MAS-Swift-Package-AppLovin"),
 .product(name: "Yodo1MasMediationApplovin-AppLovinAdapter", package: "MAS-Swift-Package-AppLovin"),
-.product(name: "Yodo1MasMediationApplovin-A11MediationAppLovinMAXAdapter", package: "MAS-Swift-Package-AppLovin"),
 ```
 
 > Only the products you add to your target — and their transitive dependencies
